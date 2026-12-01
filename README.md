@@ -3,6 +3,11 @@
 A native Android application built with Kotlin and Jetpack Compose, designed to manage community cash flows for KSTC while providing essential match-day utility tools (**Qibla Compass** & **Tennis Score Tracker**). The app features a serverless backend, syncing financial data bi-directionally in real-time with Google Sheets via a Google Apps Script (GAS) Webhook.
 
 ---
+## 📸 Screenshots
+
+| Home Dashboard | Transaction History | Qibla Compass | Tennis Scoreboard |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/Screenshot_20261119-075113_Cash Logger.png" width="200" alt="Home Dashboard"> | <img src="screenshots/Screenshot_20261119-075357_Cash Logger.png" width="200" alt="Transaction History"> | <img src="screenshots/Screenshot_20261119-075421_Cash Logger.png" width="200" alt="Qibla Compass"> | <img src="screenshots/Screenshot_20261119-075441_Cash Logger.png" width="350" alt="Tennis Scoreboard"> |
 
 ## ✨ Features
 
